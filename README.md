@@ -1,122 +1,93 @@
-# 🌐 Personal Portfolio Website Templates
+<div align="center">
 
-![MIT License](https://img.shields.io/badge/License-MIT-green.svg)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/yehia-mohammed-1518a1222/)
+# Personal Portfolio Templates
 
-A curated collection of meticulously crafted personal portfolio templates, engineered for the modern developer.
+**A collection of 9 standalone portfolio website starters.**
 
----
+Built with HTML, CSS, and JavaScript. Each template lives in its own folder and can be opened and customized independently.
 
-## 🎯 Core Philosophy: The Intersection of Design and Engineering
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./License)
+[![Templates](https://img.shields.io/badge/templates-9-2563EB?style=flat-square)](#the-templates)
 
-With over a decade of experience in front-end development, I've learned that a successful portfolio is more than just a list of projects. It's a statement of your professional identity, a testament to your skills, and your primary tool for making a powerful first impression.
-
-These templates are born from a philosophy of **pragmatic elegance**. They embody the following principles:
-
--   **Performance-First:** In today's fast-paced digital world, every millisecond counts. These templates are optimized for speed, ensuring a seamless user experience. Assets are minimal, and the code is structured for efficient rendering.
--   **Developer-Centric:** The codebase is clean, well-documented, and organized. The goal is to make customization intuitive and enjoyable, not a chore. You should be able to make it *your own* in minutes, not hours.
--   **Aesthetic Minimalism:** The design is clean and modern, focusing on typography, whitespace, and a strong visual hierarchy. The goal is to let your work shine, without distracting clutter.
--   **Accessibility (a11y):** The web should be for everyone. These templates are built with accessibility in mind, using semantic HTML and best practices to ensure they are usable by as many people as possible.
+</div>
 
 ---
 
-## 🚀 Live Previews & Screenshots
+## The templates
 
-Below are live previews and screenshots of each template. I recommend replacing the placeholder screenshots with GIFs or images of your actual projects to make a stronger impact.
+Choose a folder to explore its source files:
 
-| Portfolio # | Live Preview | Screenshot |
-| :---: | :---: | :---: |
-| 1 | [Click here](https://your-live-preview-link-1.com) | ![Portfolio 1 Preview](https://via.placeholder.com/400x250.png?text=Portfolio+1) |
-| 2 | [Click here](https://your-live-preview-link-2.com) | ![Portfolio 2 Preview](https://via.placeholder.com/400x250.png?text=Portfolio+2) |
-| 3 | [Click here](https://your-live-preview-link-3.com) | ![Portfolio 3 Preview](https://via.placeholder.com/400x250.png?text=Portfolio+3) |
-| 4 | [Click here](https://your-live-preview-link-4.com) | ![Portfolio 4 Preview](https://via.placeholder.com/400x250.png?text=Portfolio+4) |
-| 5 | [Click here](https://your-live-preview-link-5.com) | ![Portfolio 5 Preview](https://via.placeholder.com/400x250.png?text=Portfolio+5) |
-| 6 | [Click here](https://your-live-preview-link-6.com) | ![Portfolio 6 Preview](https://via.placeholder.com/400x250.png?text=Portfolio+6) |
-| 7 | [Click here](https://your-live-preview-link-7.com) | ![Portfolio 7 Preview](https://via.placeholder.com/400x250.png?text=Portfolio+7) |
-| 8 | [Click here](https://your-live-preview-link-8.com) | ![Portfolio 8 Preview](https://via.placeholder.com/400x250.png?text=Portfolio+8) |
-| 9 | [Click here](https://your-live-preview-link-9.com) | ![Portfolio 9 Preview](https://via.placeholder.com/400x250.png?text=Portfolio+9) |
+| Template | Source |
+| --- | --- |
+| 01 | [Personal Portfolio #1](./Personal%20Portfolio%20%231/) |
+| 02 | [Personal Portfolio #2](./Personal%20Portfolio%20%232/) |
+| 03 | [Personal Portfolio #3](./Personal%20Portfolio%20%233/) |
+| 04 | [Personal Portfolio #4](./Personal%20Portfolio%20%234/) |
+| 05 | [Personal Portfolio #5](./Personal%20Portfolio%20%235/) |
+| 06 | [Personal Portfolio #6](./Personal%20Portfolio%20%236/) |
+| 07 | [Personal Portfolio #7](./Personal%20Portfolio%20%237/) |
+| 08 | [Personal Portfolio #8](./Personal%20Portfolio%20%238/) |
+| 09 | [Personal Portfolio #9](./Personal%20Portfolio%20%239/) |
 
----
+Live preview links are not configured in this repository yet. The source for each template is available in its folder.
 
-## 🛠️ The Tech Stack: A Deliberate Choice
+## What's included
 
-The technologies used were chosen for their robustness, flexibility, and industry-wide adoption. This isn't just a random collection of tools; it's a carefully selected stack designed for creating high-quality, modern web experiences.
+The folders contain independent portfolio layouts and their supporting assets. Depending on the template, you'll find:
 
-### Core Technologies
-*   **HTML5:** Leveraging semantic elements like `<header>`, `<nav>`, `<main>`, `<section>`, and `<footer>` to build a well-structured and accessible foundation. This is crucial for SEO and for assistive technologies.
-*   **CSS3:** Utilizing modern CSS features like **Flexbox** and **Grid** for complex layouts, **Custom Properties** for theming and maintainability, and **Transitions/Animations** for a dynamic user experience.
-*   **JavaScript (ES6+):** Writing clean, modern, and efficient JavaScript. Using features like `const`/`let`, arrow functions, template literals, and DOM manipulation to create interactive and engaging portfolios. No reliance on heavy libraries like jQuery.
+- An `index.html` page for the portfolio content and structure.
+- A stylesheet for layout, colors, typography, and responsive styling.
+- JavaScript for interactive elements.
+- Local images or other assets where needed.
 
-### Framework
-*   **Tailwind CSS:** A utility-first CSS framework that allows for rapid UI development without sacrificing uniqueness. It's highly customizable and encourages a consistent design system. By using Tailwind, we avoid writing custom CSS for every little thing, leading to a more maintainable and scalable codebase.
+The implementation can differ between templates, so check the files in the folder you choose before customizing it.
 
----
+## Run locally
 
-## 📂 Project Structure
+No build step is required for the static templates.
 
-Each portfolio template follows a simple and intuitive project structure:
+1. Clone the repository:
 
-```
-Personal-Portfolio-#[Number]/
-├── 📄 index.html      # The main HTML file
-├── 🎨 style.css       # Custom CSS styles, animations, and Tailwind extensions
-├── 📜 jss.js          # Custom JavaScript for interactivity
-└── 🖼️ me.webp          # Placeholder image for the portfolio
-└── ℹ️ README.md        # Project-specific details (if any)
-```
+   ```bash
+   git clone https://github.com/yehia-official/Personal-Portfolios.git
+   ```
 
----
+2. Open one of the template folders.
+3. Open its `index.html` in a browser, or use the VS Code Live Server extension.
 
-## 🚀 Getting Started: Your Journey Begins Here
+## Customize a template
 
-Follow these steps to get a local copy up and running.
+Before publishing your own version, replace the sample content and assets:
 
-### Prerequisites
+- Update the name, introduction, experience, and project information.
+- Replace sample profile images with your own images.
+- Review all social and contact links.
+- Check the layout on mobile and desktop.
+- Add a privacy notice or contact consent where your use case requires it.
 
--   A modern web browser (Chrome, Firefox, Safari, Edge).
--   A code editor of your choice (e.g., VS Code, Sublime Text, Atom).
--   Basic knowledge of HTML, CSS, and JavaScript.
+## Technology
 
-### Installation & Customization
+- HTML5
+- CSS3
+- JavaScript
+- Local assets
 
-1.  **Clone the repository:**
-    ```sh
-    git clone https://github.com/your-username/your-repo-name.git
-    ```
-2.  **Navigate to your chosen portfolio:**
-    ```sh
-    cd "Personal Portfolio #1"
-    ```
-3.  **Open `index.html` in your browser:**
-    Simply drag the `index.html` file into your browser window or use a live server extension in your code editor for a better development experience.
-4.  **Customize:**
-    -   **Content:** Open `index.html` and edit the text to reflect your personal information, projects, and experience.
-    -   **Styling:** Open `style.css` to tweak colors, fonts, or add your own custom styles. The existing styles are minimal, making it easy to build upon.
-    -   **Images:** Replace the placeholder images with your own.
+Some templates may use additional libraries or patterns. Their source files are the source of truth for each implementation.
 
----
+## Contributing
 
-## 🤝 Contributing
+Improvements and additional templates are welcome. Keep each template self-contained and include any setup notes needed to run it.
 
-Contributions are what make the open-source community such an amazing place to learn, inspire, and create. Any contributions you make are **greatly appreciated**.
+1. Fork the repository.
+2. Create a feature branch.
+3. Make and test your changes.
+4. Open a pull request with a short description and screenshots when useful.
 
-1.  Fork the Project
-2.  Create your Feature Branch (`git checkout -b feature/AmazingFeature`)
-3.  Commit your Changes (`git commit -m 'Add some AmazingFeature'`)
-4.  Push to the Branch (`git push origin feature/AmazingFeature`)
-5.  Open a Pull Request
+## License
 
----
+Distributed under the MIT License. See [License](./License) for details.
 
-## 📄 License
+## Contact
 
-Distributed under the MIT License. See `LICENSE` for more information.
-
----
-
-## 📬 Contact
-
-If you'd like to connect or have any questions, feel free to reach out:
-
--   📧 Email: [yahiamohammedyup@gmail.com](mailto:yahiamohammedyup@gmail.com)
--   💼 LinkedIn: [Yehia Mohammed](https://www.linkedin.com/in/yehia-mohammed-1518a1222/)
+- LinkedIn: [Yehia Mohammed](https://www.linkedin.com/in/yehia-mohammed-1518a1222/)
+- Email: [yahiamohammedyup@gmail.com](mailto:yahiamohammedyup@gmail.com)
